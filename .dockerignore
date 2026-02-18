@@ -1,0 +1,11 @@
+node_modules
+package-lock.json
+coverage
+.env
+.env.*
+README.md
+HELP.md
+LICENSE
+.git
+.idea
+.DS_Store

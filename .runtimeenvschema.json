@@ -1,0 +1,7 @@
+{
+  "type": "object",
+  "properties": {
+    "VITE_APP_CONFIG_AAA": { "type": "string" }
+  },
+  "required": ["VITE_APP_CONFIG_AAA"]
+}
